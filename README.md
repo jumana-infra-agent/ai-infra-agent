@@ -26,3 +26,9 @@ python sec_check.py
 
 ## Notes
 - Sample telemetry and exported reports (`report.json`, `sec_report.json`) are for testing/portfolio review; avoid committing secrets or `.env`.
+## Dashboard Preview
+
+![NOC Overview](1.jpeg)
+![Systems & Processes](2.jpeg)
+![Network Intelligence](3.jpeg)
+![Security Audit](4.jpeg)
